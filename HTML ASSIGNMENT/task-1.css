@@ -1,0 +1,94 @@
+/* Styles the whole page */
+.changing-heading {
+    font-family:sans-serif;
+    font-weight: bold;
+    transition: color 0.5s ease;
+    cursor: pointer;
+}
+.changing-heading:hover {
+    color: blue;
+}
+body{
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+    color: black;
+    margin: 20px;
+}
+
+/* Main heading */
+.changing-heading{
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Small heading */
+h5{
+    color: blue;
+    font-size: 20px;
+}
+
+/* Paragraph */
+p{
+    color: #444;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Image */
+img{
+    border: 3px solid black;
+}
+
+/* Second headings */
+h2{
+    color: darkgreen;
+}
+
+/* List */
+ul{
+    background-color: white;
+}
+
+/* Table */
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th{
+    background-color: navy;
+    color: white;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Form */
+form{
+    background-color: white;
+    padding: 20px;
+    border: 2px solid gray;
+}
+
+/* Input fields */
+input, select{
+    padding: 5px;
+}
+
+/* Submit button */
+input[type="submit"]{
+    background-color: green;
+    color: white;
+}
+
+/* Reset button */
+input[type="reset"]{
+    background-color: red;
+    color: white;
+}
+
+ 
